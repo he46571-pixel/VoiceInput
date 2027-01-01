@@ -52,14 +52,18 @@ Windows 輕量級懸浮語音輸入工具（Python / Tkinter），結合 **Googl
 
 ## 安裝方式
 
-### 方式一：VoiceInputLite 安裝包（免管理員權限）
-Lite 安裝精靈（`installer_lite.py`）會將程式解壓至 `%LOCALAPPDATA%\VoiceInputLite\`，冷啟動約 0.5 秒：
-- 不包含龐大的 ML 推論庫，體積輕量。
-- 首次需要離線或備援推論時，會自動從 PyPI 下載鎖定版本的 `faster-whisper` / `onnxruntime` / `ctranslate2` 等套件至 `%USERPROFILE%\Documents\VoiceTyper\runtime\`，並以 **SHA-256 雜湊驗證**與 Zip-Slip 路徑穿越防護。
-- 可自行使用 PyInstaller 搭配專案內 `.spec` 檔打包：
-  - `VoiceInput.spec`：完整內建版
-  - `VoiceInputLite.spec`：輕量版主程式（`--onedir`）
-  - `VoiceInputLiteSetup.spec`：輕量版安裝精靈
+### 方式一：下載已打包安裝檔（推薦）
+前往 [GitHub Releases v2.0.0](https://github.com/he46571-pixel/VoiceInput/releases/tag/v2.0.0) 下載：
+
+- **[`VoiceInputLite-Setup.exe`](https://github.com/he46571-pixel/VoiceInput/releases/download/v2.0.0/VoiceInputLite-Setup.exe)**（約 31.3 MB，輕量版免管理員安裝精靈）：
+  - 解壓至 `%LOCALAPPDATA%\VoiceInputLite\`，冷啟動約 0.5 秒。
+  - 不包含龐大的 ML 推論庫，體積輕量；首次需要離線或備援推論時，會自動從 PyPI 下載鎖定版本的 `faster-whisper` / `onnxruntime` / `ctranslate2` 等套件至 `%USERPROFILE%\Documents\VoiceTyper\runtime\`，並以 **SHA-256 雜湊驗證**與 Zip-Slip 路徑穿越防護。
+- **`VoiceInput-v2.0.0-full-win64.zip`**（完整內建版免安裝壓縮包，已內建 `faster-whisper` / `onnxruntime` / `ctranslate2` 推論庫，解壓即可離線啟動）。
+
+可自行使用 PyInstaller 搭配專案內 `.spec` 檔打包：
+- `VoiceInput.spec`：完整內建版
+- `VoiceInputLite.spec`：輕量版主程式（`--onedir`）
+- `VoiceInputLiteSetup.spec`：輕量版安裝精靈
 
 ### 方式二：從原始碼執行
 ```powershell

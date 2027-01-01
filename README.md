@@ -146,4 +146,4 @@ python voice_typer.py
 
 ## 授權
 
-本專案原始碼目前尚未附加獨立 `LICENSE` 檔（保留著作權，預設 All Rights Reserved）；若需對外散布或二次開發，請先聯繫作者或待作者補上開源授權條款。
+本專案採用 [MIT License](LICENSE) 開源授權，詳見專案根目錄 `LICENSE` 檔案。

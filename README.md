@@ -58,7 +58,16 @@ Windows 輕量級懸浮語音輸入工具（Python / Tkinter），結合 **Googl
 - **[`VoiceInputLite-Setup.exe`](https://github.com/he46571-pixel/VoiceInput/releases/download/v2.0.0/VoiceInputLite-Setup.exe)**（約 31.3 MB，輕量版免管理員安裝精靈）：
   - 解壓至 `%LOCALAPPDATA%\VoiceInputLite\`，冷啟動約 0.5 秒。
   - 不包含龐大的 ML 推論庫，體積輕量；首次需要離線或備援推論時，會自動從 PyPI 下載鎖定版本的 `faster-whisper` / `onnxruntime` / `ctranslate2` 等套件至 `%USERPROFILE%\Documents\VoiceTyper\runtime\`，並以 **SHA-256 雜湊驗證**與 Zip-Slip 路徑穿越防護。
-- **`VoiceInput-v2.0.0-full-win64.zip`**（完整內建版免安裝壓縮包，已內建 `faster-whisper` / `onnxruntime` / `ctranslate2` 推論庫，解壓即可離線啟動）。
+- **[`VoiceInput-v2.0.0-full-win64.zip`](https://github.com/he46571-pixel/VoiceInput/releases/download/v2.0.0/VoiceInput-v2.0.0-full-win64.zip)**（約 106.4 MB，完整內建版免安裝壓縮包）：已內建 `faster-whisper` / `onnxruntime` / `ctranslate2` 推論庫。
+
+> [!IMPORTANT]
+> **`VoiceInput-v2.0.0-full-win64.zip` 使用重點（必看）**
+> 1. **請務必「完整解壓縮」**：解壓後會得到 `VoiceInput\` 資料夾（內含 `VoiceInput.exe` 與 `_internal\`），**請勿直接在壓縮軟體內雙擊執行**。
+> 2. **保留資料夾結構**：`VoiceInput.exe` 與 `_internal\` **必須放在同一層**，切勿單獨拖曳或搬移 `VoiceInput.exe`。
+> 3. **建議存放位置**：解壓至一般可寫入目錄（例如 `D:\Tools\VoiceInput\`），對 `VoiceInput.exe` 右鍵建立桌面捷徑（不要只複製 exe）。
+> 4. **啟動與熱鍵**：雙擊 `VoiceInput\VoiceInput.exe` 啟動後，按 **`F9`** 即可開始／停止錄音。
+> 5. **首次離線使用**：完整版免下載 runtime，但首次啟用本機 Whisper 時會自動下載模型權重至 `%USERPROFILE%\Documents\VoiceTyper\models\`。
+> 6. **與 Lite 版互斥**：兩者共用單實例保護，請擇一開啟即可。
 
 可自行使用 PyInstaller 搭配專案內 `.spec` 檔打包：
 - `VoiceInput.spec`：完整內建版

@@ -1,0 +1,47 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# PyInstaller outputs
+build/
+dist/
+*.exe
+*.manifest
+*.zip
+*.tar.gz
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Models & local runtime
+models/
+runtime/
+*.bin
+*.onnx
+*.pt
+*.pth
+*.safetensors
+*.gguf
+*.model
+
+# Local config, secrets & environment
+.env
+.env.*
+config.json
+config_fast.json
+config_pure_fast.json
+settings.json
+*.pem
+*.key
+
+# Backups, recordings & logs
+backup/
+*.bak
+*.log
+*.wav
+*.mp3
+transcription_log.txt*
+last_recording.wav
